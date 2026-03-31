@@ -1,0 +1,35 @@
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 42px;
+    padding: 0 1.75rem;
+    border-radius: 8px;
+    border: 0;
+    font-size: 1rem;
+    font-weight: 600;
+    line-height: 1;
+    text-decoration: none;
+    cursor: pointer;
+    transition: none;
+}
+
+.btn.btn-primary {
+    background-color: #0f8352 !important;
+    color: #ffffff !important;
+    box-shadow: none;
+}
+
+.btn.btn-primary:hover {
+    background-color: #14ae6d !important;
+}
+
+.btn.btn-primary:active {
+    background-color: #0a5737 !important;
+    transform: translateY(1px);
+}
+
+.btn:focus-visible {
+    outline: 0;
+    box-shadow: 0 0 0 3px rgba(15, 131, 82, 0.2);
+}

@@ -1,0 +1,68 @@
+.site-header {
+    background: #ffffff;
+    border-bottom: 1px solid #e5e7eb;
+    box-shadow: 0 1px 8px rgba(0, 0, 0, 0.25);
+}
+
+.site-header .container,
+.site-footer .container,
+.container {
+    max-width: 1280px;
+}
+
+.site-logo img {
+    display: block;
+}
+
+#customer-login-container {
+    align-items: start;
+}
+
+.card {
+    border: 1px solid #e3e8e6;
+    border-radius: 0;
+    background: #ffffff;
+    box-shadow: none;
+}
+
+#customer-login-container .card {
+    height: auto;
+}
+
+.site-footer {
+    margin-top: 4rem;
+    background: #ffffff;
+}
+
+.site-footer .footer-title {
+    margin-bottom: 0;
+}
+
+.site-footer small {
+    color: #6d6d6d;
+}
+
+.section-heading {
+    margin-bottom: 1rem;
+}
+
+.form-divider {
+    border-top: 1px solid #d1d5db;
+    padding-top: 1.5rem;
+}
+
+.success-page-card {
+    max-width: 720px;
+    margin: 0 auto;
+}
+
+@media (max-width: 1023px) {
+    .site-header .container {
+        padding-top: 1rem;
+        padding-bottom: 1rem;
+    }
+
+    .site-footer {
+        margin-top: 3rem;
+    }
+}
